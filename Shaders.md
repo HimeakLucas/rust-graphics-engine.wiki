@@ -21,3 +21,11 @@ out vec4 FragColor;
 void main() {
     FragColor = vec4(1.0);
 }
+```
+## Shaders permitem controlar 
+* Iluminação
+* Cores
+* Texturas
+* Efeitos visuais
+
+
