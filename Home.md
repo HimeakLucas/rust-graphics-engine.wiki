@@ -1,6 +1,6 @@
 # Rust Graphics Engine
 
-Bem-vindo à Wiki do **Rust Graphics Engine** 🚀
+Bem-vindo à Wiki do **Rust Graphics Engine** 
 
 Este projeto é um **motor gráfico em Rust** baseado em **OpenGL**, focado em aprendizado, experimentação e construção de um pipeline gráfico moderno.
 
