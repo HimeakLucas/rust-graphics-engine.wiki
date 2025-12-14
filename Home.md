@@ -12,6 +12,7 @@ Este projeto é um **motor gráfico em Rust** baseado em **OpenGL**, focado em a
 
 ## Conteúdo da Wiki
 - [Introdução](Introdução)
+- [Rust](Rust)
 - [Instalação](Instalação)
 - [Estrutura do Projeto](Estrutura-do-Projeto)
 - [Shaders](Shaders)
