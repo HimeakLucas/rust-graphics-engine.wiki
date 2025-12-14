@@ -7,3 +7,6 @@ Contribuições são bem-vindas!
 2. Crie uma branch
 ```bash
 git checkout -b feature/minha-feature
+```
+3. Faça commits claros
+4. Abra um Pull Request
