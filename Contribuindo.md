@@ -10,3 +10,8 @@ git checkout -b feature/minha-feature
 ```
 3. Faça commits claros
 4. Abra um Pull Request
+
+## Boas praticas 
+* Código limpo e comentado
+* Seguir padrão do projeto
+* Documentar novas features
